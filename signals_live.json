@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:18:51Z",
+  "generated_at": "2026-12-06T17:14:24Z",
   "source": "github-actions",
   "cfpb": {
     "ok": true,
@@ -9,14 +9,12 @@
   },
   "google_trends": {
     "ok": true,
-    "raw_index": 62,
-    "attempts": 3,
-    "stale": true,
-    "last_error": "TooManyRequestsError: The request failed: Google returned a response with code 429"
+    "raw_index": 53,
+    "attempts": 1
   },
   "refinance": {
     "ok": true,
-    "raw_index": 28,
+    "raw_index": 25,
     "attempts": 1
   }
 }
