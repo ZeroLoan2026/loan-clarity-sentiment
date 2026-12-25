@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:45:14Z",
+  "generated_at": "2026-12-25T15:47:57Z",
   "source": "github-actions",
   "cfpb": {
     "ok": true,
@@ -9,12 +9,12 @@
   },
   "google_trends": {
     "ok": true,
-    "raw_index": 46,
+    "raw_index": 44,
     "attempts": 1
   },
   "refinance": {
     "ok": true,
-    "raw_index": 36,
+    "raw_index": 31,
     "attempts": 1
   }
 }
