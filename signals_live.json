@@ -1,20 +1,20 @@
 {
-  "generated_at": "2027-01-01T16:47:37Z",
+  "generated_at": "2027-01-02T15:26:36Z",
   "source": "github-actions",
   "cfpb": {
     "ok": true,
     "count_90d": 4271,
     "stale": true,
-    "last_error": "ReadTimeout: The read operation timed out"
+    "last_error": "HTTP 404"
   },
   "google_trends": {
     "ok": true,
-    "raw_index": 38,
+    "raw_index": 41,
     "attempts": 1
   },
   "refinance": {
     "ok": true,
-    "raw_index": 48,
+    "raw_index": 46,
     "attempts": 1
   }
 }
